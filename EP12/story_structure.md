@@ -1,4 +1,4 @@
-# EP11: 寂静 (The Silence)
+# EP12: 寂静 (The Silence)
 ## Complete Story & Monologue Structure
 
 ---
@@ -10,7 +10,7 @@
 
 **Essence:** Before the final awakening, there must be silence. Not the absence of sound, but the presence of awareness. In silence, you meet yourself without masks, without stories, without noise. Silence is the threshold before coming home.
 
-**Connection to EP12:** EP12 reveals "you are the player, this was your game." That truth can only be heard in silence. EP11 prepares the vessel.
+**Connection to EP12:** EP12 reveals "you are the player, this was your game." That truth can only be heard in silence. EP12 prepares the vessel.
 
 ---
 
@@ -216,7 +216,7 @@ Black background, elegant white Chinese text centered, minimalist typography, 16
 
 **Essence:** We fill every moment with noise because we're terrified of silence. But silence isn't empty — it's full. It's the space where everything exists. Before the final awakening, you must enter the silence. In the silence, you meet yourself before you were named.
 
-**Connection to Series:** EP10打开了一扇门（空虚）。EP11让你走进那扇门（安静）。EP12告诉你门后面是什么（回家）。寂静是觉醒前的门槛。
+**Connection to Series:** EP10打开了一扇门（空虚）。EP12让你走进那扇门（安静）。EP12告诉你门后面是什么（回家）。寂静是觉醒前的门槛。
 
 ---
 

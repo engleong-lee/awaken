@@ -1,5 +1,5 @@
 # 醒来 (AWAKEN) — Monologue Podcast Series
-## 12-Episode Late-Night Companion
+## 13-Episode Late-Night Companion
 
 ---
 
@@ -18,7 +18,7 @@ Each episode script goes into its existing folder:
 │   ├── script.md
 │   ├── script_monologue.md
 │   └── ...
-└── ... (EP03-EP12)
+└── ... (EP03-EP13)
 ```
 
 ## Phase 1: Content Generation
@@ -1595,7 +1595,7 @@ Black background, elegant white Chinese text centered, minimalist typography, 16
 
 ---
 
-# EP09: 游戏 (The Divine Game)
+# EP10: 游戏 (The Divine Game)
 - ⬜ Script generated
 
 ## Core Theme
@@ -1761,7 +1761,7 @@ Black background, elegant white Chinese text centered, minimalist typography, 16
 
 ---
 
-# EP10: 空虚 (Emptiness)
+# EP11: 空虚 (Emptiness)
 - ⬜ Script generated
 
 ## Core Theme
@@ -1903,7 +1903,7 @@ Black background, elegant white Chinese text centered, minimalist typography, 16
 
 ---
 
-# EP11: 身份 (Identity)
+# EP12: 身份 (Identity)
 - ⬜ Script generated
 
 ## Core Theme
@@ -2045,7 +2045,7 @@ Black background, elegant white Chinese text centered, minimalist typography, 16
 
 ---
 
-# EP12: 回家 (Coming Home) — FINALE
+# EP13: 回家 (Coming Home) — FINALE
 - ⬜ Script generated
 
 ## Core Theme
