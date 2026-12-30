@@ -35,7 +35,7 @@
 13:14 转圈的秘密
 14:41 2027，还没被听见的歌
 16:42 结尾：2027的第一首歌
-17:57 片尾曲：至明日的舞
+17:57 片尾曲：致明日的舞
 
 💬 留言告诉我：2027年的第一首歌，你想放哪一首？
 
@@ -43,7 +43,7 @@
 Background: Sky Clearing by Epic Spectrum
 Source: https://freetouse.com/music
 Royalty Free Music for Video (Safe)
-Ending song: 至明日的舞 — [ARTIST / CREDIT]
+Ending song: 致明日的舞 — 陳奕迅 Eason Chan（曲：林家謙 / 詞：Oscar）
 
 ## Hashtags (paste at end of description; first 3 show above title)
 #醒来 #深夜陪伴 #2027跨年
